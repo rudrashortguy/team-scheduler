@@ -1,0 +1,34 @@
+{
+  "name": "team-scheduler",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "react": "latest",
+    "react-dom": "latest",
+    "axios": "latest",
+    "r": "latest",
+    "e": "latest",
+    "a": "latest",
+    "c": "latest",
+    "t": "latest",
+    "-": "latest",
+    "b": "latest",
+    "i": "latest",
+    "g": "latest",
+    "l": "latest",
+    "n": "latest",
+    "d": "latest",
+    "x": "latest",
+    "o": "latest",
+    "s": "latest",
+    "f": "latest"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build"
+  },
+  "browserslist": [
+    "> 0.5%",
+    "last 2 versions"
+  ]
+}
